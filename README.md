@@ -1,7 +1,7 @@
 # EX.NO.10 – CONTENT CREATION USING PROMPT PATTERNS
 
-**Name:** Balaji K
-**Reg. No.:** 212223060028
+## Name: Balaji K
+## Reg. No.: 212223060028
 
 ## AIM
 
